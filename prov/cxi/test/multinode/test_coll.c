@@ -948,7 +948,7 @@ int main(int argc, char **argv)
 	struct avset_ary setary;
 	struct dlist_entry joinlist;
 	const char *testname;
-	char opt;
+	int opt;
 	int i;
 
 	/* by default, perform all tests */
