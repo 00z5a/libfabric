@@ -385,7 +385,7 @@ void usage()
 
 int main(int argc, char *argv[])
 {
-	char c;
+	int c;
 	int parallel = 1;
 	char *endptr;
 	char configured_peerhostname[128] = { 0 };
